@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Ali Uğur 👋
+Computer Engineering senior at Konya Technical University.
+I build from sensors to servers to screens.
 
-<!--
-**aliugur1/aliugur1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌐 [Portfolio](https://ali-ugur.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/ali-u%C4%9Fur/) · ✉️ au.ugur1@gmail.com
 
-Here are some ideas to get you started:
+## Projects
+- **BeeMind**: hive monitoring with ESP32, FastAPI and anomaly detection
+- **BeeMora**: offline-first beekeeping app (React Native, Expo)
+- **TİD Öğren**: Turkish Sign Language learning PWA (Next.js)
+- **Savtek**: university club website and admin panel (React, Supabase)
+- **Fersha**: restaurant POS (C#, .NET 8, SQL Server)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+TypeScript · React · Next.js · Node.js · FastAPI · PostgreSQL · ESP32 · Python
